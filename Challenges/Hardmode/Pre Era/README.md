@@ -9,21 +9,21 @@ No Accel = No Wave Streaming
 ```DmNoYWxsZW5nZSBzcGFtAQAAAAZ3YWtldXAAAAAACgAAABh0b3dlci5tb2R1bGUudXNlcG9zaXRpb24IY29uc3RhbnQCAQAAAAhjb25zdGFudAUAAAAAAAAAABh0b3dlci5tb2R1bGUudXNlcG9zaXRpb24IY29uc3RhbnQCAgAAAAhjb25zdGFudAUAAAAAAAAAABh0b3dlci5tb2R1bGUudXNlcG9zaXRpb24IY29uc3RhbnQCBAAAAAhjb25zdGFudAUAAAAAAAAAABd0b3dlci5tb2R1bGUudXNlaW5zdGFudAhjb25zdGFudAICAAAAF3Rvd2VyLm1vZHVsZS51c2VpbnN0YW50CGNvbnN0YW50AgEAAAAXdG93ZXIubW9kdWxlLnVzZWluc3RhbnQIY29uc3RhbnQCAwAAAAxnZW5lcmljLmdvdG8IY29uc3RhbnQCAAAAABd0b3dlci5tb2R1bGUudXNlaW5zdGFudAhjb25zdGFudAIEAAAAF3Rvd2VyLm1vZHVsZS51c2VpbnN0YW50CGNvbnN0YW50AgUAAAAXdG93ZXIubW9kdWxlLnVzZWluc3RhbnQIY29uc3RhbnQCBgAAAA==```
 
 #### Quick-Navigation
-- &nbsp; 1 - [Forest](#Forest (R1))
-- &nbsp; 2 - [Desert](#Desert (R2))
-- &nbsp; 3 - [Winter](#Winter (R3))
-- &nbsp; 4 - [Underground](#Underground (R4))
-- &nbsp; 5 - [Volcano](#Volcano (R5))
-- &nbsp; 6 - [High Mountain](#High_Mountain (R6))
-- &nbsp; 7 - [Jungle](#Jungle (R7))
-- &nbsp; 8 - [Metallic Ruins](#Metallic_Ruins (R8))
-- &nbsp; 9 - [Beach](#Beach (R9))
-- 10 - [Ocean](#Ocean (R10))
-- 11 - [Neutral](#Neutral (R11))
-- 12 - [Dark Realm](#Dark_Realm (R12))
-- 13 - [Heaven](#Heaven (R13))
-- 14 - [Universe](#Universe (R14))
-- 15 - [Chaos](#Chaos (R15))
+- &nbsp; 1 - [Forest](#Forest-(R1))
+- &nbsp; 2 - [Desert](#Desert-(R2))
+- &nbsp; 3 - [Winter](#Winter-(R3))
+- &nbsp; 4 - [Underground](#Underground-(R4))
+- &nbsp; 5 - [Volcano](#Volcano-(R5))
+- &nbsp; 6 - [High Mountain](#High-Mountain-(R6))
+- &nbsp; 7 - [Jungle](#Jungle-(R7))
+- &nbsp; 8 - [Metallic Ruins](#Metallic-Ruins-(R8))
+- &nbsp; 9 - [Beach](#Beach-(R9))
+- 10 - [Ocean](#Ocean-(R10))
+- 11 - [Neutral](#Neutral-(R11))
+- 12 - [Dark Realm](#Dark-Realm-(R12))
+- 13 - [Heaven](#Heaven-(R13))
+- 14 - [Universe](#Universe-(R14))
+- 15 - [Chaos](#Chaos-(R15))
 
 ## Forest (R1)
 
@@ -317,7 +317,7 @@ YzUtNiBoYXJkO2ZvdW5kYXRpb24uYmF0dGVyeTtyZWdlbmVyYXRpb24ucmVsYXRpdmU7YXVyYS5mcm9z
 ```
 
 
-## High_Mountain (R6)
+## High Mountain (R6)
 
 **C1**
 
@@ -463,7 +463,7 @@ Needs Pre Era Solution
 ```
 
 
-## Metallic_Ruins (R8)
+## Metallic Ruins (R8)
 
 **C1**
 
@@ -711,7 +711,7 @@ YzExLTUgaGFyZDthdXJhLm1vbnNvb247ZGVmZW5zZS5kZWZpYW5jZTthdXJhLmZyb3N0O2F1cmEuc3Rv
 ```
 
 
-## Dark_Realm (R12)
+## Dark Realm (R12)
 
 **C1**
 
