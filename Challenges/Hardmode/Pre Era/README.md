@@ -9,23 +9,23 @@ No Accel = No Wave Streaming
 ```DmNoYWxsZW5nZSBzcGFtAQAAAAZ3YWtldXAAAAAACgAAABh0b3dlci5tb2R1bGUudXNlcG9zaXRpb24IY29uc3RhbnQCAQAAAAhjb25zdGFudAUAAAAAAAAAABh0b3dlci5tb2R1bGUudXNlcG9zaXRpb24IY29uc3RhbnQCAgAAAAhjb25zdGFudAUAAAAAAAAAABh0b3dlci5tb2R1bGUudXNlcG9zaXRpb24IY29uc3RhbnQCBAAAAAhjb25zdGFudAUAAAAAAAAAABd0b3dlci5tb2R1bGUudXNlaW5zdGFudAhjb25zdGFudAICAAAAF3Rvd2VyLm1vZHVsZS51c2VpbnN0YW50CGNvbnN0YW50AgEAAAAXdG93ZXIubW9kdWxlLnVzZWluc3RhbnQIY29uc3RhbnQCAwAAAAxnZW5lcmljLmdvdG8IY29uc3RhbnQCAAAAABd0b3dlci5tb2R1bGUudXNlaW5zdGFudAhjb25zdGFudAIEAAAAF3Rvd2VyLm1vZHVsZS51c2VpbnN0YW50CGNvbnN0YW50AgUAAAAXdG93ZXIubW9kdWxlLnVzZWluc3RhbnQIY29uc3RhbnQCBgAAAA==```
 
 #### Quick-Navigation
-- [Forest](#Forest)
-- [Desert](#Desert)
-- [Winter](#Winter)
-- [Underground](#Underground)
-- [Volcano](#Volcano)
-- [High Mountain](#High_Mountain)
-- [Jungle](#Jungle)
-- [Metallic Ruins](#Metallic_Ruins)
-- [Beach](#Beach)
-- [Ocean](#Ocean)
-- [Neutral](#Neutral)
-- [Dark Realm](#Dark_Realm)
-- [Heaven](#Heaven)
-- [Universe](#Universe)
-- [Chaos](#Chaos)
+- &nbsp; 1 - [Forest](#forest-r1)
+- &nbsp; 2 - [Desert](#desert-r2)
+- &nbsp; 3 - [Winter](#winter-r3)
+- &nbsp; 4 - [Underground](#underground-r4)
+- &nbsp; 5 - [Volcano](#volcano-r5)
+- &nbsp; 6 - [High Mountain](#high-mountain-r6)
+- &nbsp; 7 - [Jungle](#jungle-r7)
+- &nbsp; 8 - [Metallic Ruins](#metallic-ruins-r8)
+- &nbsp; 9 - [Beach](#beach-r9)
+- 10 - [Ocean](#ocean-r10)
+- 11 - [Neutral](#neutral-r11)
+- 12 - [Dark Realm](#dark-realm-r12)
+- 13 - [Heaven](#heaven-r13)
+- 14 - [Universe](#universe-r14)
+- 15 - [Chaos](#chaos-r15)
 
-## Forest
+## Forest (R1)
 
 **C1**
 
@@ -81,7 +81,7 @@ TYq7CsMwDAB/xXivaZYO9aeUDootx6J+BEkeQui/10ug08HdnXYtA3empmKf5mXDcnuYDBzN4u4+9dEi
 ```
 
 
-## Desert
+## Desert (R2)
 
 **C1**
 
@@ -143,7 +143,7 @@ Non WINCE solution by Luna
 vVVdc6JIFP0rUz7vWtiErWGteQAU1FEnkoSP3poHupsI2t1SAiJu7X/fS6IbSJyqZGt2ebDspvvec8859/Jnj/AyzvapLPLe75/+6FH062/DPIs57z+m+zgvdnsxzJM05qxfyvQQ7/OID2lU9LNdFe+H+/iRx7To0ygrolSerx52KRvGMt6v6z6J8pReFo98V13+7+N18y8q0p182aM15alcnwPR3a61AjzZTuZxX8ZlsY947/svn3o53afZGb3pLOr5fWga8Ix8lhD/oSTCU6nQB0SsjKf9dfOrnwjCCkN2je80hSAmifMwDZFeUtVNiFyNbbk8YOmqYTDjc8kSJrwTm8x46A8yImj7rGm4iUJUxmmqFQS5A4hVsmDJqaOfosDNCLoJMbILyPXP+9BfKlGA+VzwEjvejeUsD0QuldDXFBPwUcfLiaWJCPJDngMVyjfAsJkLXBM0GBGk13iyaOMYGS/Pj/YXGHklDmZZWGuSQFxLdTkVWkLltowg99gHHIGZUMGBoxvApg9CceSjiXtgyKvnIgEOjkpkJBuCtBNz7JIZY6OLf6rfrtrvFy0I7f3Zptl5g2HS4l54wNUsx/7qI/rMmePVRNh1fKdlcN6FuwV17DoKAGeqbYnqpaDD7KwLxMG8W8P4c3ttVGf441mnVmM9fc239WRAo1CA5xLwaY3GzLSh7kEF64zC2bkAPpu6VlwC5nMNXQ8a99UVHS3D3XbzGevXvE6dJ6+rbY7cA0YM8rXPrXzAItiEgd7gWWQjHCwVKjzoHfBl1dV45DAO/VRH/qLESFdI5/3U+g9ymrZ68d3ggCdeDloNKPKyC/+Oc+5zX98y/wh+sTfM4Qg3uguXxx1eVreQRxDH2zBL24SBCTF4+bau92p3vPT9Dvt2zpx1dy50c1u398p7+tUKq5/kn3SsX/dw8srD6zcYrGZcmuzqXIMefa7JTJ5zv2iThKqbAY6mj7c46PAxHgXLCvvHfC4gNzo2fRowR1dxMH3RT3onDJqc73x0btbYxzArlgrkSOjETSL/xm3NPBX0Vhicjfzq9tVMSGGm5v/v/FtZj5PqX8ymH8U3ZyvjKLGvwTzlm8YTUQCzD2pnTlJg+BYBB5f41704Nroeuvv8FfqpwXEKkZ1j9+d6Aub4sydk850zmxrhrsZZ4NahX4VX/RGYB4o4aKiXH+z/r5CDE6cqmdAzbGgINz0vZwfyAPyqsy2t3qNbe//Ll973v/4G
 ```
 
-## Winter
+## Winter (R3)
 
 **C1**
 
@@ -192,7 +192,7 @@ Needs Pre Era Solution
 
 ```
 
-## Underground
+## Underground (R4)
 
 **C1**
 
@@ -263,7 +263,7 @@ BGM0LTYBAAAADWdhbWUubmV3cm91bmQAAAAABAAAABd0b3dlci5tb2R1bGUudXNlaW5zdGFudBhnYW1l
 ```
 
 
-## Volcano
+## Volcano (R5)
 
 **C1**
 
@@ -317,7 +317,7 @@ YzUtNiBoYXJkO2ZvdW5kYXRpb24uYmF0dGVyeTtyZWdlbmVyYXRpb24ucmVsYXRpdmU7YXVyYS5mcm9z
 ```
 
 
-## High_Mountain
+## High Mountain (R6)
 
 **C1**
 
@@ -376,7 +376,7 @@ zVZtj6JIEP4rGz/fGWzHzXJmP4AC6qoj7EgDl/1A0wzgNA0BFPVy//0KX8HjLjPJXbIkGrqprnrqqbf+
 ```
 
 
-## Jungle
+## Jungle (R7)
 
 **C1**
 
@@ -463,7 +463,7 @@ Needs Pre Era Solution
 ```
 
 
-## Metallic_Ruins
+## Metallic Ruins (R8)
 
 **C1**
 
@@ -539,7 +539,7 @@ YzgtNiBoYXJkO2VuZXJneS5iYXNpYztlbmVyZ3kucmVnZW5lcmF0aW9uO2VuZXJneS5mbG93O3NwZWxs
 ```
 
 
-## Beach
+## Beach (R9)
 
 **C1**
 
@@ -595,7 +595,7 @@ YzktNjtmb3VuZGF0aW9uLmdyYW5pdGU7Zm91bmRhdGlvbi5kaWFtb25kO3JlZ2VuZXJhdGlvbi5yZWxh
 ```
 
 
-## Ocean
+## Ocean (R10)
 
 **C1**
 
@@ -655,7 +655,7 @@ YzEwLTYgSGFyZDthdHRhY2suc3BlZWQ7YXR0YWNrLm11bHRpc2hvdDthdHRhY2suYm91bmNlO2F0dGFj
 ```
 
 
-## Neutral
+## Neutral (R11)
 
 **C1**
 
@@ -711,7 +711,7 @@ YzExLTUgaGFyZDthdXJhLm1vbnNvb247ZGVmZW5zZS5kZWZpYW5jZTthdXJhLmZyb3N0O2F1cmEuc3Rv
 ```
 
 
-## Dark_Realm
+## Dark Realm (R12)
 
 **C1**
 
@@ -779,7 +779,7 @@ YzEyLTYgSGFyZDthdHRhY2suc3BlZWQ7ZmlyZS5pbmNpbmVyYXRpb247c3RlaW5pLmNoYWluZWQuYmFs
 ```
 
 
-## Heaven
+## Heaven (R13)
 
 **C1**
 
@@ -843,7 +843,7 @@ XZDBTgQhDIZfZTN3iSae5OrBdzAeOtAdmmUKaYvrxPjuYnaIjhfS/+On/cvnNOeGVYhNp6fT6xQe7u8e
 ```
 
 
-## Universe
+## Universe (R14)
 
 **C1**
 
@@ -903,7 +903,7 @@ XZBBSgQxEEWvMvTegCAuzNaFdxAX1Ul1UnQ6CVWVVhHvbpyezKCbUO/z+TzyNc2pYWXKKtPT6XVy9w93
 ```
 
 
-## Chaos
+## Chaos (R15)
 
 **C1**
 
