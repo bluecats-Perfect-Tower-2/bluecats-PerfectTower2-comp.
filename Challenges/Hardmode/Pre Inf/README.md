@@ -11,25 +11,25 @@ Low Accel = Turn off Wave Surge, Wave Vortex, Wave Horizon, Wave Breach and Infi
 ```DmNoYWxsZW5nZSBzcGFtAQAAAAZ3YWtldXAAAAAACgAAABh0b3dlci5tb2R1bGUudXNlcG9zaXRpb24IY29uc3RhbnQCAQAAAAhjb25zdGFudAUAAAAAAAAAABh0b3dlci5tb2R1bGUudXNlcG9zaXRpb24IY29uc3RhbnQCAgAAAAhjb25zdGFudAUAAAAAAAAAABh0b3dlci5tb2R1bGUudXNlcG9zaXRpb24IY29uc3RhbnQCBAAAAAhjb25zdGFudAUAAAAAAAAAABd0b3dlci5tb2R1bGUudXNlaW5zdGFudAhjb25zdGFudAICAAAAF3Rvd2VyLm1vZHVsZS51c2VpbnN0YW50CGNvbnN0YW50AgEAAAAXdG93ZXIubW9kdWxlLnVzZWluc3RhbnQIY29uc3RhbnQCAwAAAAxnZW5lcmljLmdvdG8IY29uc3RhbnQCAAAAABd0b3dlci5tb2R1bGUudXNlaW5zdGFudAhjb25zdGFudAIEAAAAF3Rvd2VyLm1vZHVsZS51c2VpbnN0YW50CGNvbnN0YW50AgUAAAAXdG93ZXIubW9kdWxlLnVzZWluc3RhbnQIY29uc3RhbnQCBgAAAA==```
 
 #### Quick-Navigation
-- [Forest](#Forest)
-- [Desert](#Desert)
-- [Winter](#Winter)
-- [Underground](#Underground)
-- [Volcano](#Volcano)
-- [High Mountain](#High_Mountain)
-- [Jungle](#Jungle)
-- [Metallic Ruins](#Metallic_Ruins)
-- [Beach](#Beach)
-- [Ocean](#Ocean)
-- [Neutral](#Neutral)
-- [Dark Realm](#Dark_Realm)
-- [Heaven](#Heaven)
-- [Universe](#Universe)
-- [Chaos](#Chaos)
+- &nbsp; 1 - [Forest](#forest-r1)
+- &nbsp; 2 - [Desert](#desert-r2)
+- &nbsp; 3 - [Winter](#winter-r3)
+- &nbsp; 4 - [Underground](#underground-r4)
+- &nbsp; 5 - [Volcano](#volcano-r5)
+- &nbsp; 6 - [High Mountain](#high-mountain-r6)
+- &nbsp; 7 - [Jungle](#jungle-r7)
+- &nbsp; 8 - [Metallic Ruins](#metallic-ruins-r8)
+- &nbsp; 9 - [Beach](#beach-r9)
+- 10 - [Ocean](#ocean-r10)
+- 11 - [Neutral](#neutral-r11)
+- 12 - [Dark Realm](#dark-realm-r12)
+- 13 - [Heaven](#heaven-r13)
+- 14 - [Universe](#universe-r14)
+- 15 - [Chaos](#chaos-r15)
 
 ---
 
-## Forest
+## Forest (R1)
 
 **C1**
 
@@ -91,7 +91,7 @@ RcoxCoAwDAXQq0h3Cy4O9ijiEPXXFkOUNMVBvLuL4PaGd7uZK07NYsUNzei6tg/xqLKS5UP8piTZEFZE
 
 ---
 
-## Desert
+## Desert (R2)
 
 **C1**
 
@@ -157,7 +157,7 @@ fVLLbsMgEPyVyOcG2WnVVrHUQ3+jzgHDGq/KS7AkjaL8e8GuG9WKelmxM+wwDFyqXifwAS3Far/5qHbb
 
 ---
 
-## Winter
+## Winter (R3)
 
 **C1**
 
@@ -236,7 +236,7 @@ TYsxCoUwEAWvIulNI/zCHEUsYnwxC8sim+SjiHcXq1jOMHOZhSt2JSnZjN1khv7nVkRIhlVERigOR0he
 
 ---
 
-## Underground
+## Underground (R4)
 
 **C1**
 
@@ -332,7 +332,7 @@ BGM0LTYBAAAADWdhbWUubmV3cm91bmQAAAAABAAAABd0b3dlci5tb2R1bGUudXNlaW5zdGFudBhnYW1l
 
 ---
 
-## Volcano
+## Volcano (R5)
 
 **C1**
 
@@ -398,7 +398,7 @@ rVTbbpwwEP2VFc8tgmyyirJV1fYb8tbNgzEDjBY81ngcclH+vTYOqyzaqlXLy8g+Ppy52JzXrOo9WEYj
 
 ---
 
-## High_Mountain
+## High Mountain (R6)
 
 **C1**
 
@@ -462,7 +462,7 @@ zVZtj6JIEP4rGz/fGWzHzXJmP4AC6qoj7EgDl/1A0wzgNA0BFPVy//0KX8HjLjPJXbIkGrqprnrqqbf+
 
 ---
 
-## Jungle
+## Jungle (R7)
 
 **C1**
 
@@ -555,7 +555,7 @@ Open the module tab before run and never manually scroll it to make sure that th
 
 ---
 
-## Metallic_Ruins
+## Metallic Ruins (R8)
 
 **C1**
 
@@ -639,7 +639,7 @@ Might need to disable x3 at low fps
 
 ---
 
-## Beach
+## Beach (R9)
 
 **C1**
 
@@ -701,7 +701,7 @@ ZYrLCsIwEEV/RbI3S0HzKeJi2t42wemkTCY+EP9dpVoK7s495z5cwxWTJrHiDpuj2293oc9VOrKUxQ9K
 
 ---
 
-## Ocean
+## Ocean (R10)
 
 **C1**
 
@@ -769,7 +769,7 @@ TVAxbgQhDPzKafugpEkR2hT5Q5TCC2axDswKmz1FUf4edu+4S8XYM57R8DPNqeFaiVWmt9Pn5F6en15P
 
 ---
 
-## Neutral
+## Neutral (R11)
 
 **C1**
 
@@ -830,7 +830,7 @@ YzExLTUgaGFyZDthdXJhLm1vbnNvb247ZGVmZW5zZS5kZWZpYW5jZTthdXJhLmZyb3N0O2F1cmEuc3Rv
 
 ---
 
-## Dark_Realm
+## Dark Realm (R12)
 
 **C1**
 
@@ -910,7 +910,7 @@ bZDBasNADER/pfjehfbQQ/ZTQg7y7tgW3ihGkltMyb9nTTbgQ24zD2YY6b/ry4pFWdy608e5+/r+/IkQ
 
 ---
 
-## Heaven
+## Heaven (R13)
 
 **C1**
 
@@ -974,7 +974,7 @@ XZDBTgQhDIZfZTN3iSae5OrBdzAeOtAdmmUKaYvrxPjuYnaIjhfS/+On/cvnNOeGVYhNp6fT6xQe7u8e
 
 ---
 
-## Universe
+## Universe (R14)
 
 **C1**
 
@@ -1051,7 +1051,7 @@ zVTLbsIwEPwVlHOxkpbSqpF66G8UDo69Mas668gPHkL8e+2EQIlQVSQOvVjeWXt2Mt7NPqt0gNYieZe9
 
 ---
 
-## Chaos
+## Chaos (R15)
 
 **C1**
 
